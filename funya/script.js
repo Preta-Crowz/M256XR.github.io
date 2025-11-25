@@ -5,138 +5,138 @@
 // ==========================================
 const questions = [
     {
-        text: "Q1. まずは基本から。普段のプレイスタイルは？",
+        text: "Q1. 우선 기본부터, 평소에 플레이하는 스타일은?",
         options: [
-            { text: "ボイスチャットで喋る", score: 0, tags: ["voice"] },
-            { text: "無言（Mute）で筆談やジェスチャー", score: 4, tags: ["mute", "cute_move"] },
-            { text: "ボイチェンを使って喋る", score: 3, tags: ["voice", "babiniku"] },
-            { text: "寝てることが多い", score: 5, tags: ["sleep"] }
+            { text: "마이크를 켜고 말한다", score: 0, tags: ["voice"] },
+            { text: "묵언으로 펜 혹은 제스쳐를 사용한다", score: 4, tags: ["mute", "cute_move"] },
+            { text: "보이스 체인저를 사용해서 말한다", score: 3, tags: ["voice", "babiniku"] },
+            { text: "잘때가 많다", score: 5, tags: ["sleep"] }
         ]
     },
     {
-        text: "Q2. メインアバターの身長設定は？",
+        text: "Q2. 메인 아바타의 키는 어느정도?",
         options: [
-            { text: "150cm以上（高身長・リアル寄り）", score: 0, tags: ["cool"] },
-            { text: "130cm前後（少し小柄な少女/少年）", score: 2, tags: ["normal"] },
-            { text: "90-110cm（VRChat標準サイズ）", score: 5, tags: ["standard_cute"] },
-            { text: "70cm以下（ロリ・マスコット・人外）", score: 8, tags: ["small", "mascot"] }
+            { text: "150cm 이상 (큰 키, 현실적인 타입)", score: 0, tags: ["cool"] },
+            { text: "130cm 정도 (약간 작은 소녀/소년)", score: 2, tags: ["normal"] },
+            { text: "90-110cm (VRChat 평균 사이즈)", score: 5, tags: ["standard_cute"] },
+            { text: "70cm 이하 (로리, 마스코트, 인외)", score: 8, tags: ["small", "mascot"] }
         ]
     },
     {
-        text: "Q3. フルトラッキング（FBT）は使ってる？",
+        text: "Q3. 풀트래킹은 쓰고있어?",
         options: [
-            { text: "持ってない / 3点・デスクトップ", score: 0 },
-            { text: "持ってるけど棒立ちが多い", score: 2 },
-            { text: "女の子座りや横寝のためだけに使う", score: 7, tags: ["fbt_cute"] },
-            { text: "ダンスやパフォーマンスに使う", score: 1, tags: ["active"] }
+            { text: "가지고 있지 않음 / 3점 트래킹 (트래커 없음) / 데스크톱", score: 0 },
+            { text: "가지고 있지만 보통 일어서있다", score: 2 },
+            { text: "M자로 앉거나 잘때만 쓴다", score: 7, tags: ["fbt_cute"] },
+            { text: "댄스나 퍼포먼스에 사용한다", score: 1, tags: ["active"] }
         ]
     },
     {
-        text: "Q4. 鏡（ミラー）の前にいる時の行動は？",
+        text: "Q4. 거울 앞에서 하는 행동은?",
         options: [
-            { text: "自分のアバターに見惚れてポーズ", score: 6, tags: ["narcissist"] },
-            { text: "後ろの人の会話に参加", score: 1 },
-            { text: "端っこで座ってボーッとする", score: 4, tags: ["passive"] },
-            { text: "ミラーは消して相手を見る派", score: 0, tags: ["hardcore"] }
+            { text: "자신의 아바타를 보고 포즈를 취한다", score: 6, tags: ["narcissist"] },
+            { text: "뒷사람과 대화한다", score: 1 },
+            { text: "끄트머리에 앉아 멍때린다", score: 4, tags: ["passive"] },
+            { text: "거울을 끄고 상대를 본다", score: 0, tags: ["hardcore"] }
         ]
     },
     {
-        text: "Q5. フレンドに「頭なでなで」された！",
+        text: "Q5. 친구가 당신의 머리를 쓰다듬었을때 반응은?",
         options: [
-            { text: "「やめろ！」と払いのける", score: 3, tags: ["tsundere_check"] },
-            { text: "されるがまま（無抵抗）", score: 6, tags: ["accept"] },
-            { text: "自分からすり寄って「もっと」", score: 10, tags: ["addict"] },
-            { text: "撫で返して主導権を握る", score: 0, tags: ["dom"] }
+            { text: "거부한다", score: 3, tags: ["tsundere_check"] },
+            { text: "가만히 받는다", score: 6, tags: ["accept"] },
+            { text: "스스로 다가가서 더 해달라고 한다", score: 10, tags: ["addict"] },
+            { text: "역으로 쓰다듬는다", score: 0, tags: ["dom"] }
         ]
     },
     {
-        text: "Q6. お酒を飲んだ時（VRC飲み）の変化は？",
+        text: "Q6. 술을 마셨을때 변화는? (브음주 기준)",
         options: [
-            { text: "飲まない / 変わらない", score: 0 },
-            { text: "声がデカくなってオラつく", score: -2, tags: ["orora"] },
-            { text: "すぐ寝落ちする", score: 5, tags: ["sleep_gap"] },
-            { text: "距離感がバグって甘えん坊になる", score: 10, tags: ["drunk_cute"] }
+            { text: "마시지 않는다 / 변화가 없다", score: 0 },
+            { text: "목소리가 커진다", score: -2, tags: ["orora"] },
+            { text: "그대로 잠든다", score: 5, tags: ["sleep_gap"] },
+            { text: "귀여움 받고싶어진다", score: 10, tags: ["drunk_cute"] }
         ]
     },
     {
-        text: "Q7. 「ファントムセンス（VR感覚）」はある？",
+        text: "Q7. 브감각 있어?",
         options: [
-            { text: "視覚のみ。感覚はない", score: 0 },
-            { text: "撫でられたらフワッとする気がする", score: 4 },
-            { text: "くすぐったい・温度を感じる", score: 8, tags: ["sensitive"] },
-            { text: "痛覚まである（ガチ勢）", score: 6, tags: ["masochist"] }
+            { text: "감각은 없다", score: 0 },
+            { text: "쓰다듬 받으면 기분이 좋아진다", score: 4 },
+            { text: "간지럼이나 온도를 느낀다", score: 8, tags: ["sensitive"] },
+            { text: "통각까지 느낀다", score: 6, tags: ["masochist"] }
         ]
     },
     {
-        text: "Q8. Publicワールドで初対面の人への対応は？",
+        text: "Q8. 퍼블릭 월드에서 처음 만나는 사람에게 하는 반응은?",
         options: [
-            { text: "自分からガンガン話しかける", score: 0, tags: ["extrovert"] },
-            { text: "話しかけられたら対応する", score: 3 },
-            { text: "フレンドの後ろに隠れる", score: 7, tags: ["shy"] },
-            { text: "無言でアバター芸をして気を引く", score: 6, tags: ["attention"] }
+            { text: "먼저 말을 건넨다", score: 0, tags: ["extrovert"] },
+            { text: "말을 걸면 대화한다", score: 3 },
+            { text: "친구 뒤에 숨는다", score: 7, tags: ["shy"] },
+            { text: "말 없이 아바타로 시선을 끈다", score: 6, tags: ["attention"] }
         ]
     },
     {
-        text: "Q9. 「かわいい」と言われた時のリアクション",
+        text: "Q9. \"귀엽다\"고 들으면 어떤 반응?",
         options: [
-            { text: "「かわいくねーよ！」と即否定", score: 5, tags: ["tsundere_trigger"] },
-            { text: "「ありがとう～」と素直に喜ぶ", score: 3, tags: ["pure"] },
-            { text: "「......///（無言で赤面）」", score: 8, tags: ["blush"] },
-            { text: "「俺はかっこいいんだよ！」", score: 4, tags: ["denial"] }
+            { text: "\"귀엽지 않아\"라고 바로 부정한다", score: 5, tags: ["tsundere_trigger"] },
+            { text: "인정하고 기뻐한다", score: 3, tags: ["pure"] },
+            { text: "\"....../// (말 없이 얼굴을 붉힌다)\"", score: 8, tags: ["blush"] },
+            { text: "\"난 귀여운게 아니라 멋진거야!\"", score: 4, tags: ["denial"] }
         ]
     },
     {
-        text: "Q10. 好きな「距離感」は？",
+        text: "Q10. 좋아하는 \"거리감\"은?",
         options: [
-            { text: "ぶつからない程度の距離", score: 0 },
-            { text: "隣に並んで座るくらい", score: 3 },
-            { text: "膝枕やバックハグ", score: 8, tags: ["skinship"] },
-            { text: "アバターが埋まるくらい重なりたい", score: 10, tags: ["fusion"] }
+            { text: "부딪치지 않을 정도로 거리를 둔다", score: 0 },
+            { text: "옆에 나란히 앉는다", score: 3 },
+            { text: "무릎베개 혹은 백허그", score: 8, tags: ["skinship"] },
+            { text: "아바타가 파묻힐 정도로 가까이 있고싶다", score: 10, tags: ["fusion"] }
         ]
     },
     {
-        text: "Q11. お砂糖（パートナー）へのスタンス",
+        text: "Q11. 과몰입에 대한 스탠스",
         options: [
-            { text: "興味ない・ソロでいい", score: 0 },
-            { text: "いい人がいれば欲しい", score: 3 },
-            { text: "常に募集してる・甘やかされたい", score: 9, tags: ["want_love"] },
-            { text: "既にいて、デレデレである", score: 6, tags: ["has_sugar"] }
+            { text: "관심 없다 / 솔로가 좋다", score: 0 },
+            { text: "좋은 사람이 있으면 좋겠다", score: 3 },
+            { text: "항상 모집중 / 응석부리고 싶다", score: 9, tags: ["want_love"] },
+            { text: "이미 있다", score: 6, tags: ["has_sugar"] }
         ]
     },
     {
-        text: "Q12. 嫉妬深いほう？",
+        text: "Q12. 질투가 많은편?",
         options: [
-            { text: "全く気にしない", score: 0 },
-            { text: "少しモヤッとする程度", score: 3 },
-            { text: "仲良い人が他の人と撫で合ってると嫌", score: 7, tags: ["heavy"] },
-            { text: "独占欲の塊である", score: 10, tags: ["yandere"] }
+            { text: "전혀 없다", score: 0 },
+            { text: "약간 답답한 정도", score: 3 },
+            { text: "좋아하는 사람이 다른 사람한테 귀여움 받는건 싫어", score: 7, tags: ["heavy"] },
+            { text: "독점욕의 덩어리", score: 10, tags: ["yandere"] }
         ]
     },
     {
-        text: "Q13. 自分のことをどう呼ぶ？（一人称）",
+        text: "Q13. 자신을 부르는 방법은? (일본어 1인칭) * 한국어 미대응 문제, 문제 변경 전까지 적당히 골라주세오..",
         options: [
-            { text: "俺・僕", score: 0 },
-            { text: "私（わたし）", score: 2 },
-            { text: "うち・自分", score: 3 },
-            { text: "自分の名前・のじゃ", score: 6, tags: ["rp"] }
+            { text: "오레/보쿠", score: 0 },
+            { text: "와타시", score: 2 },
+            { text: "나/자신", score: 3 },
+            { text: "3인칭/늙은것처럼 말한다", score: 6, tags: ["rp"] }
         ]
     },
     {
-        text: "Q14. 誰かに「よしよし」してあげるのは好き？",
+        text: "Q14. 누군가한테 \"오구오구\" 하는거 좋아해?",
         options: [
-            { text: "大好き。撫でる側だ", score: -5, tags: ["top"] },
-            { text: "たまにはしてあげてもいい", score: 2 },
-            { text: "いや、される方がいい", score: 7, tags: ["bottom"] },
-            { text: "お互いに撫で合いたい", score: 5, tags: ["switch"] }
+            { text: "엄청 좋다. 쓰다듬는쪽이다.", score: -5, tags: ["top"] },
+            { text: "가끔은 해주는것도 좋다.", score: 2 },
+            { text: "아니다. 당하는쪽이 좋다.", score: 7, tags: ["bottom"] },
+            { text: "서로 쓰다듬는게 좋다.", score: 5, tags: ["switch"] }
         ]
     },
     {
-        text: "Q15. 最後に。魂の性別は？",
+        text: "Q15. 마지막으로, 영혼의 성별은?",
         options: [
-            { text: "男だ！！（即答）", score: 0 },
-            { text: "最近自信がなくなってきた", score: 6, tags: ["confused"] },
-            { text: "かわいければ何でもいい", score: 4, tags: ["free"] },
-            { text: "もう美少女です", score: 8, tags: ["girl"] }
+            { text: "남자다!! (단호)", score: 0 },
+            { text: "최근 자신감이 없어지기 시작했다", score: 6, tags: ["confused"] },
+            { text: "귀여우면 뭐든지 좋다", score: 4, tags: ["free"] },
+            { text: "이미 미소녀다", score: 8, tags: ["girl"] }
         ]
     }
 ];
@@ -249,12 +249,12 @@ function showResult() {
         text = "普段はキリッとしていますが、気を抜くと「ふにゃ」っとした部分が出ます。特にお酒が入ったり、眠い時は防御力がゼロになります。";
     }
     else if (percentage <= 75) {
-        type = "愛されマスコット";
-        text = "そこにいるだけで周りが癒やされる存在。撫でられることに抵抗がなく、むしろ喜びを感じ始めています。みんなのペット枠です。";
+        type = "사랑받는 마스코트";
+        text = "주변에 있는것으로 치유받는 존재. 쓰다듬 받는것을 싫어하지 않고, 오히려 좋아하고 있습니다. 모두의 에완동물에 가까운것 같습니다.";
     }
     else {
-        type = "深淵のメス堕ち";
-        text = "手遅れです。思考回路が「かわいくあること」に最適化されています。オスとしての自我は電子の海に溶けました。来世にご期待ください。";
+        type = "심연으로 암컷타락";
+        text = "이미 늦었습니다. 사고회로가 이미 \"귀여운것\"에 최적화되었습니다. 수컷으로의 자아는 이미 전자의 바다에 녹아버렸습니다. 다음 생을 기대해주세요.";
     }
 
     // DOM反映
@@ -268,10 +268,10 @@ function showResult() {
     
     // タグ辞書
     const tagMap = {
-        "voice": "ボイス勢", "mute": "無言勢", "babiniku": "バ美肉",
-        "small": "低身長", "fbt_cute": "フルトラ勢", "drunk_cute": "酔うとデレる",
-        "sensitive": "高感度", "shy": "人見知り", "tsundere_trigger": "ツンデレ",
-        "yandere": "激重", "want_love": "構ってちゃん", "top": "攻め", "bottom": "受け"
+        "voice": "보이스 사용", "mute": "묵언", "babiniku": "버미육",
+        "small": "작은 키", "fbt_cute": "풀트", "drunk_cute": "취하면 귀여워짐",
+        "sensitive": "고감도", "shy": "낯가림", "tsundere_trigger": "츤데레",
+        "yandere": "독점욕", "want_love": "신경써줘", "top": "공격", "bottom": "수비"
     };
 
     // タグ生成
@@ -286,10 +286,10 @@ function showResult() {
 
     // 簡易パラメータ表示
     let paramsHTML = "";
-    if (collectedTags.has("top")) paramsHTML += "<li>⚔️ 攻撃性：高</li>";
-    if (collectedTags.has("bottom") || collectedTags.has("addict")) paramsHTML += "<li>🛡️ 防御力：低</li>";
-    if (collectedTags.has("narcissist")) paramsHTML += "<li>🪞 自己愛：高</li>";
-    if (collectedTags.has("sensitive")) paramsHTML += "<li>💗 感度：高</li>";
+    if (collectedTags.has("top")) paramsHTML += "<li>⚔️ 공격성 : 높음</li>";
+    if (collectedTags.has("bottom") || collectedTags.has("addict")) paramsHTML += "<li>🛡️ 방어력 : 낮음</li>";
+    if (collectedTags.has("narcissist")) paramsHTML += "<li>🪞 자기애 : 높음</li>";
+    if (collectedTags.has("sensitive")) paramsHTML += "<li>💗 감도 : 높음/li>";
     paramList.innerHTML = paramsHTML;
 
     // シェア用保存

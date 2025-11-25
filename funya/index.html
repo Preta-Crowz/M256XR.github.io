@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
@@ -18,7 +18,7 @@
         <p class="subtitle">深層心理からアバターの身長まで。<br>全15問であなたの「オスの威厳」を徹底解析。</p>
         <div class="icon-area">🧪</div>
         <button class="btn start-btn" onclick="startQuiz()">診断を始める</button>
-        <div class="footer-credit">Ver 4.0 / JS Split Edition</div>
+        <div class="footer-credit">Ver 4.0 / JS Split Edition<br />원본 <a href="https://github.com/M256XR">M256XR</a>, 한국어 번역 <a href="https://x.com/Koko_Ayame">@Koko_Ayame</a></div>
     </div>
 
     <!-- クイズ画面 -->
@@ -30,7 +30,7 @@
             <span class="q-label">QUESTION</span>
             <span class="q-count" id="q-count">01 / 15</span>
         </div>
-        <h2 id="question-text">質問読み込み中...</h2>
+        <h2 id="question-text">질문을 불러오는 중...</h2>
         <div id="options-container">
             <!-- JSでボタン生成 -->
         </div>
@@ -38,9 +38,9 @@
 
     <!-- 結果画面 -->
     <div class="container hidden" id="result-screen">
-        <h2>診断結果</h2>
+        <h2>진단 결과</h2>
         <div class="result-wrapper">
-            <div id="result-type">判定中...</div>
+            <div id="result-type">판정 중...</div>
             <div class="score-area">
                 <span class="score-label">ふニャオス度</span>
                 <span id="result-score">0%</span>
@@ -53,8 +53,8 @@
             <p id="result-text">テキスト</p>
         </div>
         
-        <button class="btn share-btn" onclick="shareTwitter()">𝕏 (Twitter)でポスト</button>
-        <button class="btn retry-btn" onclick="location.reload()">トップに戻る</button>
+        <button class="btn share-btn" onclick="shareTwitter()">𝕏 (Twitter)에 공유하기</button>
+        <button class="btn retry-btn" onclick="location.reload()">처음으로 돌아가기</button>
     </div>
 
     <!-- JSファイルの読み込み -->
